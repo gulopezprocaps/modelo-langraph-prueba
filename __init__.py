@@ -1,0 +1,2 @@
+"""Raíz del repositorio (placeholder)."""
+

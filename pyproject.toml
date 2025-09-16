@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=67.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "extractor"
+version = "0.1.0"
+description = "Extractor de documentos a JSON nativo con Mistral"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Equipo", email = "team@example.com" }]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+
+[tool.poetry.dependencies]
+langgraph = "^0.6.7"
+[project.scripts]
+doc-extractor = "extractor.cli:app"

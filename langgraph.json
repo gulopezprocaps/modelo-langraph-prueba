@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "ephi_agent": "./src/graph/builder.py:ephi_graph"
+  },
+  "env": ".env"
+}
